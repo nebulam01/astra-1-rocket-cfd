@@ -12,5 +12,4 @@ Sizing a rocket, poking airflow with **ANSYS Fluent**, and plotting the flight p
 ## Repo Files & Stack
 - **CAD:** SolidWorks assemblies/parts
 - **CFD:** ANSYS Fluent setup & case/data files
-- **Flight Sim:** OpenRocket project & trajectory export (`astra1_sim.csv`)
 - **Lab Note:** Static temperature contours hit a 3,490 K outlier scale on the first pass—benched until clamped so the rocket doesn't cosplay as a plasma torch.
