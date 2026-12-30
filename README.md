@@ -1,13 +1,13 @@
-# ASTRA-1 / K690-SF-P: Rocket Aerodynamics & Trajectory Study
+# ASTRA-1 Rocket CFD & Trajectory 🚀
 
-Preliminary rocket sizing, external CFD checks in **ANSYS Fluent**, and 3D trajectory visualization (interactive 3D plot kept in its original Turkish export).
+Sizing a rocket, poking airflow with **ANSYS Fluent**, and plotting the flight path in 3D—because "it looks stable on paper" is famous last words. (Interactive 3D plot kept in its original Turkish export.)
 
-## Summary
-- **Vehicle:** 140 cm length, 10 cm max diameter, 4,152 g loaded mass (2,352 g dry), 1.72 cal stability margin
-- **Flight Simulation Baseline:** ~2,037 m apogee, 351 m/s peak velocity (Mach 1.036), 187 m/s² max acceleration
-- **CFD Check:** ~107 m/s sub-Mach free-stream reference at 1,500 m ISA (early flight regime; separate from peak Mach)
-- **Trajectory Output:** Interactive 3D flight path (`astra1_3d_flight.html` / trajectory screenshot)
+## Flight Snapshot
+- **Airframe:** 140 cm long, 10 cm wide, 4,152 g loaded (2,352 g dry), 1.72 cal stability margin—behaving itself so far
+- **Sim Baseline:** ~2,037 m apogee, 351 m/s peak speed (Mach 1.036), 187 m/s² max kick
+- **CFD Reality Check:** ~107 m/s sub-Mach free-stream at 1,500 m ISA (early flight vibes, not peak Mach)
+- **3D Path:** Interactive flight track (`astra1_3d_flight.html` / screenshot) ready to spin around
 
-## Notes
-- Static temperature contours from the initial run showed a 3,490 K outlier scale and are excluded until clamped.
-- Tools: SolidWorks, ANSYS Fluent (Student), flight simulation software.
+## Lab Notes & Stack
+- Static temperature contours hit a 3,490 K outlier scale on the first pass—benched until clamped so the rocket doesn't cosplay as a plasma torch.
+- Toolkit: SolidWorks, ANSYS Fluent (Student), flight simulation software.
